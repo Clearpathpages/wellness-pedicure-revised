@@ -200,7 +200,11 @@ textarea{min-height:120px;resize:vertical}
 .before-after{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:520px;margin-top:40px}
 .before-after figure{margin:0;position:relative}
 .before-after img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;background:var(--lilac)}
-.before-after figcaption{position:absolute;top:12px;left:12px;padding:4px 12px;border-radius:999px;background:var(--plum-deep);color:#fff;font-size:14px;font-weight:600}
+.before-after figcaption{position:absolute;top:12px;left:12px;padding:4px 12px;border-radius:999px;background:var(--plum-deep);color:#fff;font-size:14px;font-weight:600;pointer-events:none}
+.ba-shot{all:unset;box-sizing:border-box;display:block;width:100%;border-radius:14px;cursor:zoom-in}
+.ba-shot img{display:block;transition:opacity .18s}
+.ba-shot:hover img{opacity:.88}
+.ba-shot:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .before-after p{grid-column:1/-1;color:var(--muted)}
 .stats{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .stats li{font-size:15px;color:var(--muted);line-height:1.35}
@@ -317,8 +321,8 @@ textarea{min-height:120px;resize:vertical}
         <button class="shot" type="button"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/32b01113-af95-47be-ad0e-20ae0de2095b/IMG_0182.JPG/:/rs=w:700" data-full="https://img1.wsimg.com/isteam/ip/32b01113-af95-47be-ad0e-20ae0de2095b/IMG_0182.JPG/:/rs=w:1200" alt="Angled view of a client's foot and toenails on a tiled floor"><span>Foot Health &amp; Relaxation</span></button>
       </div>
       <div class="before-after">
-        <figure><img loading="lazy" src="images/before.jpg" width="605" height="807" alt="Before treatment: a client's toenails, thickened and discolored"><figcaption>Before</figcaption></figure>
-        <figure><img loading="lazy" src="images/after.jpg" width="605" height="807" alt="After treatment: the same client's toenails, clearer and neatly groomed"><figcaption>After</figcaption></figure>
+        <figure><button class="ba-shot" type="button" aria-label="Enlarge the before photo"><img loading="lazy" src="images/before.jpg" width="605" height="807" alt="Before treatment: a client's toenails, thickened and discolored"></button><figcaption>Before</figcaption></figure>
+        <figure><button class="ba-shot" type="button" aria-label="Enlarge the after photo"><img loading="lazy" src="images/after.jpg" width="605" height="807" alt="After treatment: the same client's toenails, clearer and neatly groomed"></button><figcaption>After</figcaption></figure>
         <p>Nail restoration with a flexible, UV-cured gel resin that restores damaged or missing nails.</p>
       </div>
     </div>
@@ -483,6 +487,12 @@ document.querySelectorAll('.shot').forEach(s=>s.onclick=()=>{
   const i=s.querySelector('img');
   dlgImg.src=i.dataset.full;dlgImg.alt=i.alt;
   document.getElementById('photo-cap').textContent=s.querySelector('span').textContent;
+  dlg.showModal();
+});
+document.querySelectorAll('.ba-shot').forEach(b=>b.onclick=()=>{
+  const i=b.querySelector('img');
+  dlgImg.src=i.getAttribute('src');dlgImg.alt=i.alt;
+  document.getElementById('photo-cap').textContent=b.closest('figure').querySelector('figcaption').textContent+' treatment';
   dlg.showModal();
 });
 document.getElementById('photo-close').onclick=()=>dlg.close();
