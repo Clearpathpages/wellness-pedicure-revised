@@ -91,6 +91,8 @@ h1 em{color:var(--teal);font-style:italic}
 .points p{color:#d3cfe8;margin-top:8px;max-width:36em}
 
 #gallery{padding-bottom:0}
+#team{padding-bottom:clamp(40px,5vw,64px)}
+#reviews{padding-top:clamp(40px,5vw,64px);padding-bottom:0}
 .gallery-head{max-width:720px;margin-bottom:40px}
 .gallery-head p:last-child{color:var(--muted);margin-top:16px;font-size:19px}
 .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -472,7 +474,7 @@ function select(i){
   tabs.forEach((t,n)=>{t.setAttribute('aria-selected',n===i);t.tabIndex=n===i?0:-1});
   panel.setAttribute('aria-labelledby','tab'+i);
   const it=items[i];
-  panel.innerHTML=`<h3>${it.title}</h3><p class="desc">${it.desc}</p>${it.note?`<p class="note">${it.note}</p>`:''}<div class="actions"><a class="btn" href="booking.html#${BOOK_IDS[i]}">Book this treatment</a><a class="btn ghost" href="tel:9545944771">Ask us first</a></div>`;
+  panel.innerHTML=`<h3>${it.title}</h3><p class="desc">${it.desc}</p>${it.note?`<p class="note">${it.note}</p>`:''}<div class="actions"><a class="btn" href="booking.html#${BOOK_IDS[i]}">Book this treatment</a><a class="btn ghost" href="tel:9545944771">Ask us first: (954) 594-4771</a></div>`;
 }
 select(0);
 

@@ -244,11 +244,13 @@ document.getElementById('menu').innerHTML=groups.map(g=>`<fieldset style="all:un
   </label>`).join('')}</fieldset>`).join('');
 
 const summary=document.getElementById('summary'),bar=document.getElementById('selbar');
-const CALL='<a class="btn ghost" href="tel:9545944771">Call us</a>';
+// Show the number on the button: computers usually can't dial a tel: link, so "Call us" alone did nothing there.
+const CALL='<a class="btn ghost" href="tel:9545944771">Call (954) 594-4771</a>';
+const CALL_BAR='<a class="btn ghost" href="tel:9545944771">Call us</a>';
 function show(s){
   if(!s){
     summary.innerHTML=`<p class="label">Your appointment</p><h2>Nothing selected yet</h2><p class="empty">Choose a treatment to continue.</p>${CALL}`;
-    bar.innerHTML=`<div class="txt"><b>Choose a treatment</b>or call to ask us first</div>${CALL}`;
+    bar.innerHTML=`<div class="txt"><b>Choose a treatment</b>or call to ask us first</div>${CALL_BAR}`;
     return;
   }
   const link=`${SQUARE}/${SQUARE_IDS[s.id]}`;
@@ -257,7 +259,10 @@ function show(s){
   bar.innerHTML=`<div class="txt"><b>${s.name}</b>${s.price} &middot; ${s.time}</div><a class="btn" href="${link}" target="_blank" rel="noopener">Continue</a>`;
 }
 document.getElementById('menu').addEventListener('change',e=>show(all.find(s=>s.id===e.target.value)));
-show(null);
+// Browsers can restore the last-selected treatment on reload or Back without firing "change", so read it directly.
+function syncChecked(){const c=document.querySelector('input[name=service]:checked');show(c?all.find(s=>s.id===c.value):null)}
+syncChecked();
+addEventListener('pageshow',syncChecked);
 
 function fromHash(){
   const s=all.find(x=>x.id===location.hash.slice(1));
