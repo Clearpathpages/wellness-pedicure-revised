@@ -206,6 +206,9 @@ textarea{min-height:120px;resize:vertical}
 .ba-shot:hover img{opacity:.88}
 .ba-shot:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .before-after p{grid-column:1/-1;color:var(--muted)}
+.ba-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start;margin-top:40px}
+.ba-row .before-after{margin-top:0;max-width:none;gap:20px}
+@media (max-width:900px){.ba-row{grid-template-columns:minmax(0,520px);gap:40px}}
 .stats{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .stats li{font-size:15px;color:var(--muted);line-height:1.35}
 .stats b{display:block;font:500 26px/1.1 var(--serif);color:var(--plum-deep);margin-bottom:4px}
@@ -320,6 +323,7 @@ textarea{min-height:120px;resize:vertical}
         <button class="shot" type="button"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/32b01113-af95-47be-ad0e-20ae0de2095b/IMG_0155.JPG/:/rs=w:700" data-full="https://img1.wsimg.com/isteam/ip/32b01113-af95-47be-ad0e-20ae0de2095b/IMG_0155.JPG/:/rs=w:1200" alt="Top view of a client's foot with neatly shaped toenails"><span>Comfort &amp; Wellness Pedicures</span></button>
         <button class="shot" type="button"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/32b01113-af95-47be-ad0e-20ae0de2095b/IMG_0182.JPG/:/rs=w:700" data-full="https://img1.wsimg.com/isteam/ip/32b01113-af95-47be-ad0e-20ae0de2095b/IMG_0182.JPG/:/rs=w:1200" alt="Angled view of a client's foot and toenails on a tiled floor"><span>Foot Health &amp; Relaxation</span></button>
       </div>
+      <div class="ba-row">
       <div class="before-after">
         <figure><button class="ba-shot" type="button" aria-label="Enlarge the before photo"><img loading="lazy" src="images/before.jpg" width="605" height="807" alt="Before treatment: a client's toenails, thickened and discolored"></button><figcaption>Before</figcaption></figure>
         <figure><button class="ba-shot" type="button" aria-label="Enlarge the after photo"><img loading="lazy" src="images/after.jpg" width="605" height="807" alt="After treatment: the same client's toenails, clearer and neatly groomed"></button><figcaption>After</figcaption></figure>
@@ -328,6 +332,7 @@ textarea{min-height:120px;resize:vertical}
       <div class="before-after">
         <figure><button class="ba-shot" type="button" aria-label="Enlarge the second before photo"><img loading="lazy" src="images/before-2.jpg" width="900" height="1200" alt="Before treatment: a client's toes with a thickened, yellowed big toenail"></button><figcaption>Before</figcaption></figure>
         <figure><button class="ba-shot" type="button" aria-label="Enlarge the second after photo"><img loading="lazy" src="images/after-2.jpg" width="900" height="1200" alt="After treatment: the same client's toenails groomed and polished in deep burgundy"></button><figcaption>After</figcaption></figure>
+      </div>
       </div>
     </div>
   </section>
