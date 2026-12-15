@@ -222,6 +222,34 @@ textarea{min-height:120px;resize:vertical}
 .partner-cols li{margin-top:8px}
 @media (max-width:980px){.partner-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.partner-cols,.stats{grid-template-columns:1fr}.stats{gap:12px}.care-for{padding:22px}}
+
+#services{padding-bottom:clamp(40px,5vw,64px)}
+.onc{background:#e8f5f3;padding-block:clamp(48px,6vw,80px)}
+.onc h2{color:var(--plum-deep);max-width:16em}
+.onc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start;margin-top:32px}
+.onc-grid h3{font-size:clamp(27px,2.6vw,34px);color:var(--plum-deep)}
+.onc-desc{margin-top:14px;font-size:18px}
+.onc-who{margin-top:20px;padding-left:16px;border-left:3px solid var(--teal);color:var(--ink)}
+.onc-who b{display:block;color:var(--teal);font-size:14px;font-weight:600;margin-bottom:2px}
+.onc .actions{margin-top:26px}
+.onc-list{background:#fff;border-radius:20px;padding:clamp(22px,3vw,34px)}
+.onc-list h4{margin:0 0 6px;font:600 17px var(--sans);color:var(--plum-deep)}
+.onc-list ul{list-style:none;margin:0;padding:0}
+.onc-list li{position:relative;padding:12px 0 12px 32px;border-top:1px solid var(--line);font-size:16.5px;color:var(--muted)}
+.onc-list li:first-child{border-top:0}
+.onc-list li b{color:var(--ink);font-weight:600}
+.onc-list li::before{content:"";position:absolute;left:4px;top:19px;width:13px;height:7px;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
+.onc-faq{margin-top:clamp(32px,4vw,48px)}
+.onc-faq h3{font-size:clamp(25px,2.4vw,30px);color:var(--plum-deep);margin-bottom:12px}
+.onc-faq details{border-top:1px solid #bfdedb}
+.onc-faq details:last-of-type{border-bottom:1px solid #bfdedb}
+.onc-faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 0;font-weight:600;font-size:17.5px;cursor:pointer;list-style:none}
+.onc-faq summary::-webkit-details-marker{display:none}
+.onc-faq summary::after{content:"+";flex:none;font:400 28px/1 var(--sans);color:var(--teal)}
+.onc-faq details[open] summary::after{content:"\2013"}
+.onc-faq details p{padding:0 44px 18px 0;max-width:46em;color:var(--muted)}
+.onc-note{margin-top:24px;font-size:14px;line-height:1.55;color:var(--muted);max-width:62em}
+@media (max-width:900px){.onc-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -291,6 +319,50 @@ textarea{min-height:120px;resize:vertical}
         </ul>
         <p>We also offer athlete foot care and callus &amp; heel care, plus additional services tailored to your needs.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="onc" id="oncology">
+    <div class="wrap">
+      <h2>Gentle Oncology Care</h2>
+      <div class="onc-grid">
+        <div>
+          <h3>Oncology Wellness Pedicure</h3>
+          <p class="onc-desc">Gentle, waterless foot care for people in cancer treatment and survivors. Our oncology-trained team works in a calm, private suite with sterilized instruments opened in front of you, and plans every visit around your treatment schedule and your oncology team's OK.</p>
+          <p class="onc-who"><b>Who it's for</b>People in chemotherapy, radiation, immunotherapy or hormone therapy, survivors, and anyone with tender, peeling or sensitive skin and nails from treatment. Caregivers are always welcome.</p>
+          <div class="actions">
+            <a class="btn" href="booking.html#consultation">Book a consultation</a>
+            <a class="btn ghost" href="tel:9545944771">Call (954) 594-4771</a>
+          </div>
+        </div>
+        <div class="onc-list">
+          <h4>What's included</h4>
+          <ul>
+            <li><b>Consultation first</b> – we review your treatment, ports, lymph node history, and comfort needs</li>
+            <li><b>Waterless, no-soak care</b> – hand files preferred, no cuticle cutting</li>
+            <li><b>Light, gentle touch</b> – no deep massage, never rushed</li>
+            <li><b>Sterilized and single-use tools</b> – opened in front of you</li>
+            <li><b>Timed around your treatment</b> – we avoid low-count days</li>
+            <li><b>A simple home-care plan</b> – to keep your feet comfortable between visits</li>
+          </ul>
+        </div>
+      </div>
+      <div class="onc-faq">
+        <h3>Quick FAQ</h3>
+        <details>
+          <summary>When should I book?</summary>
+          <p>Many clients find about two weeks after an infusion is a comfortable time. If you are in active treatment, please check with your oncology team first.</p>
+        </details>
+        <details>
+          <summary>What if I don't feel well that day?</summary>
+          <p>Just call us to reschedule. If you have a fever of 100.4°F or higher, please contact your doctor. Your health always comes first.</p>
+        </details>
+        <details>
+          <summary>Will you work with my care team?</summary>
+          <p>Yes, alongside them, never instead of them. If your doctor has guidance about touch or care, we will follow it.</p>
+        </details>
+      </div>
+      <p class="onc-note">Oncology wellness pedicures are comfort and wellness services, not medical treatment, and do not replace care from your physician or oncology team. We do not diagnose. If we notice wounds, sores, infection, or pain, we will refer you to a podiatrist or physician.</p>
     </div>
   </section>
 
