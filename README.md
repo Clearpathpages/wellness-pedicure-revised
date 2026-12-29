@@ -6,6 +6,7 @@ The original Wellness Pedicures design demo, plus a **new-client assessment page
 - `booking.html` – service menu with Square booking (the Callus Therapy note now links to the assessment)
 - `images/` – before/after photos from the 2026 partner flyer
 - `privacy.html` – privacy policy, linked from every footer
+- `careers.html` – job application page, linked as "Careers" in every footer; the Apply button opens the owner's Google Form
 - `sitemap.xml` / `robots.txt` – search engine files (update the URLs if the site moves to the client's own domain)
 - `new-clients.html` – assessment form; submissions and photos are stored privately
 
