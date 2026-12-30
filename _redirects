@@ -1,0 +1,5 @@
+# Old GoDaddy page addresses
+/about         /#team       301
+/our-services  /#services   301
+/contact-us-1  /#visit      301
+/m/*           /booking.html  302

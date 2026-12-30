@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://clearpathpages.github.io/wellness-pedicure-revised/sitemap.xml
+Sitemap: https://wellness-pedicures.com/sitemap.xml

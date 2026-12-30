@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+<link rel="canonical" href="https://wellness-pedicures.com/new-clients.html">
 <title>New Client Assessment | Wellness Pedicures, Davie FL</title>
 <meta name="description" content="Send your photos and assessment to Wellness Pedicures before your first visit. A secure, three-minute form instead of texting photos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,6 @@ p{margin:0}
 .btn.ghost{background:transparent;color:var(--plum)}
 .btn.ghost:hover{background:var(--lilac);border-color:var(--plum)}
 
-.demo-bar{background:#fff4d6;color:#5a4300;text-align:center;font-size:14px;font-weight:600;padding:8px 16px;border-bottom:1px solid #f0dfa8}
 .promo{background:var(--plum-deep);color:#fff;text-align:center;font-size:14px;font-weight:500;padding:9px 16px}
 header{position:sticky;top:0;z-index:20;background:rgba(251,250,253,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:110px}
@@ -98,7 +97,6 @@ h1 em{color:var(--teal);font-style:italic}
 .privacy-note{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);max-width:62em;font-size:14px;line-height:1.6;color:#d3cfe8}
 .privacy-note b{color:#fff}
 .privacy-note a{color:#fff;text-underline-offset:3px}
-.demo-note{margin-top:18px;font-size:14px;color:#b5aed3}
 
 .sel-bar{display:none}
 
@@ -169,7 +167,6 @@ h1 em{color:var(--teal);font-style:italic}
 </style>
 </head>
 <body>
-<div class="demo-bar" role="note">Design demo for client review. Not the live website.</div>
 <div class="promo">Enjoy 10% off this month. Refer a friend and save!</div>
 
 <header>
@@ -199,7 +196,7 @@ h1 em{color:var(--teal);font-style:italic}
 
   <div class="wrap assessment-grid">
     <div class="assessment-side">
-      <div class="point"><span class="dot">1</span><div><b>Private by default</b><span>Photos are stored privately and reviewed only by our team.</span></div></div>
+      <div class="point"><span class="dot">1</span><div><b>Straight to our team</b><span>Your details and photos are used only to plan your care and reply to you.</span></div></div>
       <div class="point"><span class="dot">2</span><div><b>About three minutes</b><span>One short form replaces the back-and-forth text messages.</span></div></div>
       <div class="point"><span class="dot">3</span><div><b>A real reply</b><span>We come back to you within one business day with a care plan.</span></div></div>
       <div>
@@ -210,7 +207,11 @@ h1 em{color:var(--teal);font-style:italic}
     </div>
 
     <div id="intake-wrap">
-      <form id="intake" class="intake" novalidate>
+      <form id="intake" class="intake" name="new-client-assessment" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="company" novalidate>
+        <input type="hidden" name="form-name" value="new-client-assessment">
+        <p hidden><label>Leave this blank<input name="company" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="concerns"><input type="hidden" name="health_considerations"><input type="hidden" name="preferred_days">
+        <div hidden><input type="file" name="photo_1" tabindex="-1"><input type="file" name="photo_2" tabindex="-1"><input type="file" name="photo_3" tabindex="-1"><input type="file" name="photo_4" tabindex="-1"></div>
         <fieldset>
           <legend>01 · About you</legend>
           <label>Full name<input name="full_name" autocomplete="name" required maxlength="120"></label>
@@ -233,8 +234,8 @@ h1 em{color:var(--teal);font-style:italic}
           <legend>03 · Photos</legend>
           <label class="drop" for="photos">
             <b>Add up to 4 photos of your feet or nails</b>
-            <span>JPG or PNG. Stored privately and used only to plan your care.</span>
-            <input id="photos" type="file" accept="image/*" multiple class="sr-only">
+            <span>JPG or PNG. Optional, and used only to plan your care.</span>
+            <input id="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple class="sr-only">
           </label>
           <ul class="files" id="file-list"></ul>
         </fieldset>
@@ -247,7 +248,7 @@ h1 em{color:var(--teal);font-style:italic}
           <label>Anything else we should know?<textarea name="notes" maxlength="2000" placeholder="Previous treatments, sensitivities, or questions."></textarea></label>
         </fieldset>
 
-        <label class="consent"><input type="checkbox" name="consent" required> I agree to be contacted about my assessment and understand photos are reviewed privately by the Wellness Pedicures team.</label>
+        <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree to be contacted about my assessment, and to my details and any photos being sent to the Wellness Pedicures team by email.</label>
 
         <button class="btn" type="submit" id="send">Send my assessment</button>
         <div class="status" role="status" hidden></div>
@@ -269,15 +270,11 @@ h1 em{color:var(--teal);font-style:italic}
         <a href="privacy.html">Privacy</a>
       </div>
     </div>
-    <p class="privacy-note"><b>Privacy.</b> Details and photos you send through our new client assessment or contact form are used only to plan your care and reply to you. They are stored privately, seen only by the Wellness Pedicures team, and never sold or shared for marketing. Appointments are booked through Square, which handles your booking and payment details under its own privacy policy. Read our full <a href="privacy.html">privacy policy</a>. To see or delete what you've sent us, email <a href="mailto:wp.info@wellness-pedicures.com">wp.info@wellness-pedicures.com</a> or call <a href="tel:9545944771">(954) 594-4771</a>.</p>
-    <p class="demo-note">Design demo for client review. Not the live website.</p>
+    <p class="privacy-note"><b>Privacy.</b> Details and photos you send through our new client assessment or contact form are used only to plan your care and reply to you. They are sent to the Wellness Pedicures team by email, and never sold or shared for marketing. Appointments are booked through Square, which handles your booking and payment details under its own privacy policy. Read our full <a href="privacy.html">privacy policy</a>. To see or delete what you've sent us, email <a href="mailto:wp.info@wellness-pedicures.com">wp.info@wellness-pedicures.com</a> or call <a href="tel:9545944771">(954) 594-4771</a>.</p>
   </div>
 </footer>
 
 <script>
-const BASE44_APP_ID='6afe7143b65f95f33de56835';
-const BASE44_API=`https://base44.app/api/apps/${BASE44_APP_ID}`;
-
 const SERVICES=["Rejuvenate Healthy Feet","Sash'e Callus Therapy (Only)","Sash'e Callus Treatment (Add-on)","Diabetic Routine Nail Care","KeryFlex Toe Nail Restoration Anti-Fungal","Nano Flex Toe Nail Restoration","Onyfix Ingrown Nail Correction, 2nd Toe","In-Person Consultation","Traditional Classic Manicure","French Nail Art"];
 const GROUPS={
   concerns:["Calluses or hard skin","Damaged or fungal nails","Corns, cracked heels or ingrown toenails","Diabetes or an autoimmune condition","General nail care","Relaxation pedicure"],
@@ -298,30 +295,37 @@ const input=document.getElementById('photos'),list=document.getElementById('file
 input.onchange=()=>{files=[...input.files].slice(0,4);list.innerHTML=files.map(f=>`<li>${esc(f.name)}</li>`).join('')};
 
 const form=document.getElementById('intake'),status=form.querySelector('.status'),send=document.getElementById('send');
-async function uploadPrivate(file){
-  const fd=new FormData();fd.append('file',file);
-  const r=await fetch(`${BASE44_API}/integration-endpoints/Core/UploadPrivateFile`,{method:'POST',headers:{'X-App-Id':BASE44_APP_ID},body:fd});
-  if(!r.ok)throw new Error('upload '+r.status);
-  return (await r.json()).file_uri;
+// Shrinks each photo and drops hidden data such as location before it is sent.
+async function shrink(file,i){
+  const url=URL.createObjectURL(file);
+  try{
+    const img=new Image();img.src=url;await img.decode();
+    const k=Math.min(1,1600/Math.max(img.naturalWidth,img.naturalHeight)),c=document.createElement('canvas');
+    c.width=Math.round(img.naturalWidth*k);c.height=Math.round(img.naturalHeight*k);
+    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);
+    const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.82));
+    if(!blob)throw new Error('photo');
+    return new File([blob],`photo-${i+1}.jpg`,{type:'image/jpeg'});
+  }catch(err){throw Object.assign(new Error('photo'),{photo:file.name})}
+  finally{URL.revokeObjectURL(url)}
 }
 form.onsubmit=async e=>{
   e.preventDefault();status.hidden=false;
   if(!form.checkValidity()){status.textContent='Please add your name, a valid email, a phone number, and tick the consent box.';form.querySelector(':invalid').focus();return}
   send.disabled=true;send.textContent='Sending your assessment…';status.textContent='';status.hidden=true;
-  const d=Object.fromEntries(new FormData(form));
+  const fd=new FormData(form),d=Object.fromEntries(fd);
   try{
-    const photo_uris=[];
-    for(const f of files)photo_uris.push(await uploadPrivate(f));
-    const r=await fetch(`${BASE44_API}/entities/ClientIntake`,{method:'POST',headers:{'X-App-Id':BASE44_APP_ID,'Content-Type':'application/json'},body:JSON.stringify({
-      full_name:d.full_name.trim(),email:d.email.trim(),phone:d.phone.trim(),service_interest:d.service_interest||'',
-      concerns:picked('concerns'),conditions:picked('conditions'),preferred_days:picked('days'),preferred_time:d.preferred_time||'',
-      notes:(d.notes||'').trim(),photo_uris,consent:true,status:'new'})});
-    if(!r.ok)throw new Error('save '+r.status);
+    fd.set('concerns',picked('concerns').join(', '));
+    fd.set('health_considerations',picked('conditions').join(', '));
+    fd.set('preferred_days',picked('days').join(', '));
+    for(let i=0;i<4;i++){const n=`photo_${i+1}`;fd.delete(n);if(files[i])fd.set(n,await shrink(files[i],i))}
+    const r=await fetch('/',{method:'POST',body:fd});
+    if(!r.ok)throw new Error('send '+r.status);
     const first=esc(d.full_name.trim().split(' ')[0]||'friend');
-    document.getElementById('intake-wrap').innerHTML=`<div class="done"><h2>Assessment received</h2><p>Thank you, ${first}. Jay and the team will review your photos and details, then reach out at ${esc(d.email)} within one business day with your treatment plan and pricing.</p><ol><li>We review your assessment privately.</li><li>You get a reply with the recommended service.</li><li>You book your appointment online or by phone.</li></ol><a class="btn ghost" href="tel:9545944771">Questions? Call (954) 594-4771</a></div>`;
+    document.getElementById('intake-wrap').innerHTML=`<div class="done"><h2>Assessment received</h2><p>Thank you, ${first}. Jay and the team will review your photos and details, then reach out at ${esc(d.email)} within one business day with your treatment plan and pricing.</p><ol><li>We review your assessment.</li><li>You get a reply with the recommended service.</li><li>You book your appointment online or by phone.</li></ol><a class="btn ghost" href="tel:9545944771">Questions? Call (954) 594-4771</a></div>`;
     scrollTo({top:0,behavior:'smooth'});
   }catch(err){
-    status.hidden=false;status.textContent="We couldn't send your assessment just now. Please try again, or call us on (954) 594-4771.";
+    status.hidden=false;status.textContent=err.photo?`We couldn't read the photo "${err.photo}". Please choose a JPG or PNG instead.`:"We couldn't send your assessment just now. Please try again, or call us on (954) 594-4771.";
     send.disabled=false;send.textContent='Send my assessment';
   }
 };
