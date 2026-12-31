@@ -50,6 +50,10 @@ h1 em{color:var(--teal);font-style:italic}
 .lede a{color:var(--plum);font-weight:600}
 
 .layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,5vw,72px);align-items:start;padding-bottom:var(--section)}
+.before-book{margin-top:22px;max-width:760px;padding:16px 18px;background:var(--teal-soft);color:#084f4d;border-radius:12px;font-size:17px}
+.before-book a{color:inherit;font-weight:700;text-underline-offset:2px}
+.full-list{margin-top:14px;font-weight:600}
+.full-list a{color:var(--teal);text-underline-offset:3px}
 .group{margin-bottom:44px}
 .group:last-child{margin-bottom:0}
 .group h2{color:var(--plum-deep);margin-bottom:6px}
@@ -154,6 +158,8 @@ h1 em{color:var(--teal);font-style:italic}
       <p class="eyebrow">Book an appointment</p>
       <h1>Choose your <em>treatment.</em></h1>
       <p class="lede">Select a service to see what's included and anything we need before your visit. Not sure what you need? <a href="#consultation">Start with a consultation</a> or call <a href="tel:9545944771">(954) 594-4771</a>.</p>
+      <p class="before-book"><b>Before you book:</b> New clients need an <a href="#consultation">in-person consultation</a> before their first appointment. The $50 fee goes toward your visit. A $25 deposit is due at time of booking for all clients.</p>
+      <p class="full-list"><a href="https://wellnesspedicures.square.site/s/appointments" target="_blank" rel="noopener">See our full service list on Square</a></p>
     </div>
   </section>
 
@@ -201,8 +207,7 @@ h1 em{color:var(--teal);font-style:italic}
 
 <script>
 const SQUARE='https://book.squareup.com/appointments/kpx4hksbxa2urm/location/NHGDH1QB0M5Q4/services';
-const SQUARE_IDS={rejuvenate:'A3CISFOERU26AYASS5APQETE','callus-therapy':'SMVWTTPOMVOGPLJBYDMW63JM','callus-addon':'HQJ4X4Q54RTEMRPLFDZTQUTM',diabetic:'RIZ7VN4FNEAQONGAO7VZPPFG',keryflex:'6IOFABLIFXWUVHY5JE2FPQ2Z',nanoflex:'HXDNH6WUNF3WN65K6ZRCYTFS',onyfix:'BQ5D5E7D2OID4VBXYNABRUUJ',consultation:'CUIJIH5XCJUCG6GJMAO7JH7X',manicure:'SJ5CJPNLJCNHJJZD6WFMLTFS',french:'DRYO25EVGDM77XNQXFXGO2HQ'};
-const TEXT='<a href="sms:9545944771">954-594-4771</a>';
+const SQUARE_IDS={rejuvenate:'A3CISFOERU26AYASS5APQETE','callus-therapy':'SMVWTTPOMVOGPLJBYDMW63JM','callus-addon':'HQJ4X4Q54RTEMRPLFDZTQUTM',diabetic:'RIZ7VN4FNEAQONGAO7VZPPFG',keryflex:'6IOFABLIFXWUVHY5JE2FPQ2Z',nanoflex:'HXDNH6WUNF3WN65K6ZRCYTFS',onyfix:'BQ5D5E7D2OID4VBXYNABRUUJ',consultation:'CUIJIH5XCJUCG6GJMAO7JH7X'};
 const DEPOSIT='Deposit required before accepting appointments. All deposits are non-refundable. In the event of a no-call, no-show, a new deposit will be required to book any future appointments.';
 const groups=[
  {title:'Pedicures & foot care',services:[
@@ -224,10 +229,6 @@ const groups=[
  {title:'Consultation',services:[
   {id:'consultation',name:'In-Person Consultation',price:'$50.00',time:'30 mins',sum:'An assessment of your toenails, the interdigital area, and the skin of your feet, to determine the service and pricing for your specific case.',
    notes:['Service cannot be booked for the same day unless pre-scheduled when the consultation is booked.']}
- ]},
- {title:'Manicures & nail art',services:[
-  {id:'manicure',name:'Traditional Classic Manicure',price:'$30.00',time:'40 mins',sum:'A timeless manicure focused on clean, beautifully groomed hands and nails.',more:['Includes nail shaping, cuticle care, gentle hand massage, and your choice of polish.']},
-  {id:'french',name:'French Nail Art',price:'Price varies',time:'30 mins',sum:'French nails from $25.',notes:[`For approval, please text your inspiration picture to ${TEXT}.`]}
  ]}
 ];
 const all=groups.flatMap(g=>g.services);
@@ -272,7 +273,7 @@ function fromHash(){
 addEventListener('hashchange',fromHash);fromHash();
 addEventListener('load',fromHash);
 
-const hours=[['Monday','10:00 am to 5:00 pm'],['Tuesday','10:00 am to 7:00 pm'],['Wednesday','10:00 am to 5:00 pm'],['Thursday','10:00 am to 7:00 pm'],['Friday','10:00 am to 5:00 pm'],['Saturday','Closed'],['Sunday','Closed']];
+const hours=[['Monday','9:00 am to 5:00 pm'],['Tuesday','10:00 am to 7:00 pm'],['Wednesday','9:00 am to 5:00 pm'],['Thursday','10:00 am to 7:00 pm'],['Friday','9:00 am to 5:00 pm'],['Saturday','Closed'],['Sunday','Closed']];
 const today=(new Date().getDay()+6)%7;
 document.getElementById('hours').innerHTML=hours.map((h,i)=>`<li${i===today?' class="today"':''}><span>${h[0]}</span><span>${h[1]}</span></li>`).join('');
 
