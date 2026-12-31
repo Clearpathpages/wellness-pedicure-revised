@@ -1,0 +1,127 @@
+{
+  "heading": "Choose your",
+  "heading_accent": "treatment.",
+  "intro": "Select a service to see what's included and anything we need before your visit. Not sure what you need? [Start with a consultation](#consultation) or call [(954) 594-4771](tel:9545944771).",
+  "groups": [
+    {
+      "title": "Pedicures & foot care",
+      "services": [
+        {
+          "name": "Rejuvenate Healthy Feet",
+          "price": "$95.00",
+          "time": "1 hr 30 mins",
+          "summary": "Our Waterless Wellness Pedicure, a hygienic and moisturizing treatment using diabetic-friendly products based on botanicals and essential oils.",
+          "details": "Includes an e-file for meticulous cuticle grooming, nail trimming and shaping, nail debridement, minimal callus reduction, sugar scrub exfoliation or foot mask, steamed towels, relaxing foot massage, and regular polish application.\n\nGel polish application add-on: $15.",
+          "notes": "Deposit required before accepting appointments. All deposits are non-refundable. In the event of a no-call, no-show, a new deposit will be required to book any future appointments.",
+          "square_id": "A3CISFOERU26AYASS5APQETE",
+          "id": "rejuvenate"
+        },
+        {
+          "name": "Sash'e Callus Therapy (Only)",
+          "price": "$70.00",
+          "time": "45 mins",
+          "summary": "A non-invasive, waterless callus treatment focused on the reduction of thick, dry, or callused skin.",
+          "details": "Includes professional exfoliation, medical-grade softening agents, and deep hydration to improve skin texture.",
+          "notes": "Send your assessment before booking. [Start your assessment](new-clients.html).",
+          "square_id": "SMVWTTPOMVOGPLJBYDMW63JM",
+          "id": "callus-therapy"
+        },
+        {
+          "name": "Sash'e Callus Treatment (Add-on)",
+          "price": "$25.00",
+          "time": "30 mins",
+          "summary": "An upgraded treatment added to an existing Waterless Pedicure.",
+          "details": "A non-invasive callus treatment with professional exfoliation, medical-grade softening agents, and deep hydration.",
+          "notes": "",
+          "square_id": "HQJ4X4Q54RTEMRPLFDZTQUTM",
+          "id": "callus-addon"
+        },
+        {
+          "name": "Diabetic Routine Nail Care",
+          "price": "$65",
+          "time": "30 mins",
+          "summary": "Specialized nail grooming tools designed for individuals with diabetes and autoimmune diseases.",
+          "details": "Service includes cut nails, file, and buff.",
+          "notes": "This service does not include a wellness pedicure. Deposit required before accepting appointment.",
+          "square_id": "RIZ7VN4FNEAQONGAO7VZPPFG",
+          "id": "diabetic"
+        }
+      ]
+    },
+    {
+      "title": "Nail restoration & correction",
+      "services": [
+        {
+          "name": "KeryFlex Toe Nail Restoration Anti-Fungal",
+          "price": "Ask for pricing",
+          "time": "45 mins+",
+          "summary": "KeryFlex restores damaged or fungal nails with a natural-looking, durable resin that lasts up to 8 weeks.",
+          "details": "Listed for one hallux (big) toe.",
+          "notes": "",
+          "square_id": "6IOFABLIFXWUVHY5JE2FPQ2Z",
+          "id": "keryflex"
+        },
+        {
+          "name": "Nano Flex Toe Nail Restoration",
+          "price": "$85.00+",
+          "time": "45 mins+",
+          "summary": "Toe nail restoration service.",
+          "details": "",
+          "notes": "",
+          "square_id": "HXDNH6WUNF3WN65K6ZRCYTFS",
+          "id": "nanoflex"
+        },
+        {
+          "name": "Onyfix Ingrown Nail Correction, 2nd Toe",
+          "price": "$45.00+",
+          "time": "30 mins",
+          "summary": "A painless, non-invasive system designed to treat ingrown and involuted (curved) toenails without surgery.",
+          "details": "A composite band is applied directly to the nail plate, gently guiding the nail back to its natural, healthy shape over time through the nail's own growth process. Safe for clients with diabetes, poor circulation, and sensitive feet.",
+          "notes": "",
+          "square_id": "BQ5D5E7D2OID4VBXYNABRUUJ",
+          "id": "onyfix"
+        }
+      ]
+    },
+    {
+      "title": "Consultation",
+      "services": [
+        {
+          "name": "In-Person Consultation",
+          "price": "$50.00",
+          "time": "30 mins",
+          "summary": "An assessment of your toenails, the interdigital area, and the skin of your feet, to determine the service and pricing for your specific case.",
+          "details": "",
+          "notes": "Service cannot be booked for the same day unless pre-scheduled when the consultation is booked.",
+          "square_id": "CUIJIH5XCJUCG6GJMAO7JH7X",
+          "id": "consultation"
+        }
+      ]
+    },
+    {
+      "title": "Manicures & nail art",
+      "services": [
+        {
+          "name": "Traditional Classic Manicure",
+          "price": "$30.00",
+          "time": "40 mins",
+          "summary": "A timeless manicure focused on clean, beautifully groomed hands and nails.",
+          "details": "Includes nail shaping, cuticle care, gentle hand massage, and your choice of polish.",
+          "notes": "",
+          "square_id": "SJ5CJPNLJCNHJJZD6WFMLTFS",
+          "id": "manicure"
+        },
+        {
+          "name": "French Nail Art",
+          "price": "Price varies",
+          "time": "30 mins",
+          "summary": "French nails from $25.",
+          "details": "",
+          "notes": "For approval, please text your inspiration picture to [954-594-4771](sms:9545944771).",
+          "square_id": "DRYO25EVGDM77XNQXFXGO2HQ",
+          "id": "french"
+        }
+      ]
+    }
+  ]
+}
