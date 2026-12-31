@@ -1,0 +1,294 @@
+{
+  "hero": {
+    "eyebrow": "Certified advanced pedicure studio in Davie, FL · Se habla español",
+    "heading": "Healing",
+    "heading_accent": "one toe at a time.",
+    "intro": "Clinically guided, waterless pedicures that combine expert foot care with luxurious relaxation, in a safe, hygienic setting.",
+    "photo": "/images/hero.jpg",
+    "photo_alt": "A nail technician in a mask and teal uniform treating a client's foot"
+  },
+  "credentials": [
+    {
+      "title": "BBB Accredited",
+      "text": "Better Business Bureau"
+    },
+    {
+      "title": "Business Rate Award",
+      "text": "Honored in 2024 and 2025"
+    },
+    {
+      "title": "Podiatrist Referral Partners",
+      "text": "Partnered for your foot health"
+    },
+    {
+      "title": "Trained and certified",
+      "text": "Medical nail technicians"
+    }
+  ],
+  "concerns": {
+    "eyebrow": "Find your treatment",
+    "heading": "What's bothering your feet?",
+    "intro": "Choose what sounds closest, and we'll point you to the right place to start.",
+    "care_heading": "Care designed for",
+    "care_for": [
+      "Diabetes",
+      "Autoimmune conditions",
+      "Cancer recovery",
+      "Athletes",
+      "On your feet all day",
+      "Seniors",
+      "Men",
+      "Moms-to-be"
+    ],
+    "care_note": "We also offer athlete foot care and callus & heel care, plus additional services tailored to your needs.",
+    "items": [
+      {
+        "tab": "Calluses or hard skin",
+        "title": "Callus & Hardened Skin Therapy",
+        "description": "This gentle, waterless treatment is focused on softening and reducing thick, dry, or hardened skin. It includes professional exfoliation, softening solutions, and hydration, leaving your feet smoother and healthier.",
+        "note": "",
+        "service": "callus-therapy"
+      },
+      {
+        "tab": "Damaged or fungal nails",
+        "title": "Nail Restoration & Fungal Care",
+        "description": "KeryFlex restores damaged or fungal nails with a natural-looking, durable resin that lasts up to 8 weeks.",
+        "note": "",
+        "service": "keryflex"
+      },
+      {
+        "tab": "Corns, cracked heels, or ingrown toenails",
+        "title": "Waterless Clinical Pedicure",
+        "description": "Waterless clinical pedicures use sterile tools and medical-grade products to care for calluses, corns, and cracked heels. We gently clean around problem toenails — we never remove ingrown toenails. If a toenail is ingrown, we refer you to a podiatrist.",
+        "note": "A consultation is recommended to determine your level of service (Level 1 to 4).",
+        "service": "consultation"
+      },
+      {
+        "tab": "Diabetes or an autoimmune condition",
+        "title": "Diabetic & Autoimmune Nail Care",
+        "description": "Specialized nail grooming tools designed for individuals with diabetes and autoimmune diseases. Service includes cutting nails, filing, and buffing.",
+        "note": "",
+        "service": "diabetic"
+      },
+      {
+        "tab": "I just want a relaxing pedicure",
+        "title": "Eco-Friendly Waterless Pedicure",
+        "description": "Rejuvenate your feet with our waterless pedicure! This refreshing service promotes healthy, happy soles through expert care and a clean, eco-friendly approach.",
+        "note": "",
+        "service": "rejuvenate"
+      }
+    ]
+  },
+  "oncology": {
+    "heading": "Gentle Oncology Care",
+    "title": "Oncology Wellness Pedicure",
+    "description": "Gentle, waterless foot care for people in cancer treatment and survivors. Our oncology-trained team works in a calm, private suite with sterilized instruments opened in front of you, and plans every visit around your treatment schedule and your oncology team's OK.",
+    "who": "People in chemotherapy, radiation, immunotherapy or hormone therapy, survivors, and anyone with tender, peeling or sensitive skin and nails from treatment. Caregivers are always welcome.",
+    "included": [
+      {
+        "title": "Consultation first",
+        "text": "we review your treatment, ports, lymph node history, and comfort needs"
+      },
+      {
+        "title": "Waterless, no-soak care",
+        "text": "hand files preferred, no cuticle cutting"
+      },
+      {
+        "title": "Light, gentle touch",
+        "text": "no deep massage, never rushed"
+      },
+      {
+        "title": "Sterilized and single-use tools",
+        "text": "opened in front of you"
+      },
+      {
+        "title": "Timed around your treatment",
+        "text": "we avoid low-count days"
+      },
+      {
+        "title": "A simple home-care plan",
+        "text": "to keep your feet comfortable between visits"
+      }
+    ],
+    "faq": [
+      {
+        "question": "When should I book?",
+        "answer": "Many clients find about two weeks after an infusion is a comfortable time. If you are in active treatment, please check with your oncology team first."
+      },
+      {
+        "question": "What if I don't feel well that day?",
+        "answer": "Just call us to reschedule. If you have a fever of 100.4°F or higher, please contact your doctor. Your health always comes first."
+      },
+      {
+        "question": "Will you work with my care team?",
+        "answer": "Yes, alongside them, never instead of them. If your doctor has guidance about touch or care, we will follow it."
+      }
+    ],
+    "disclaimer": "Oncology wellness pedicures are comfort and wellness services, not medical treatment, and do not replace care from your physician or oncology team. We do not diagnose. If we notice wounds, sores, infection, or pain, we will refer you to a podiatrist or physician."
+  },
+  "waterless": {
+    "eyebrow": "Why waterless",
+    "heading": "No foot bath. That's the point.",
+    "intro": "We merge clinical expertise with waterless techniques to focus on foot health, comfort, and relaxation.",
+    "points": [
+      {
+        "title": "Hygienic by design",
+        "text": "Eliminates exposure to harmful water-borne bacteria and cross-contamination from foot baths."
+      },
+      {
+        "title": "Expert-guided care",
+        "text": "Your safety comes first in our private, hygienic setting, where trained, certified technicians focus on achieving your best results."
+      },
+      {
+        "title": "Polish that lasts",
+        "text": "Prevents nail expansion and contraction, reducing polish chipping for a flawless finish."
+      },
+      {
+        "title": "Kinder to the planet",
+        "text": "Each pedicure reduces water use for a more sustainable, cleaner experience."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "heading": "Real feet, real care.",
+    "intro": "A look at some of the feet we've cared for. Select a photo to see it larger.",
+    "photos": [
+      {
+        "photo": "/images/gallery-1.jpg",
+        "caption": "Clinical Pedicure & Nail Care",
+        "alt": "Top view of a client's foot and toenails on a tiled floor"
+      },
+      {
+        "photo": "/images/gallery-2.jpg",
+        "caption": "Healthy Nails & Nail Care",
+        "alt": "Close-up of a client's toes and toenails resting on a dark towel"
+      },
+      {
+        "photo": "/images/gallery-3.jpg",
+        "caption": "Comfort & Wellness Pedicures",
+        "alt": "Top view of a client's foot with neatly shaped toenails"
+      },
+      {
+        "photo": "/images/gallery-4.jpg",
+        "caption": "Foot Health & Relaxation",
+        "alt": "Angled view of a client's foot and toenails on a tiled floor"
+      }
+    ],
+    "before_after": [
+      {
+        "before": "/images/before.jpg",
+        "before_alt": "Before treatment: a client's toenails, thickened and discolored",
+        "after": "/images/after.jpg",
+        "after_alt": "After treatment: the same client's toenails, clearer and neatly groomed",
+        "text": "Nail restoration with a flexible, UV-cured gel resin that restores damaged or missing nails."
+      },
+      {
+        "before": "/images/before-2.jpg",
+        "before_alt": "Before treatment: a client's toes with a thickened, yellowed big toenail",
+        "after": "/images/after-2-restored.jpg",
+        "after_alt": "After treatment: the same client's toenails groomed, with the big toenail restored to a smooth, natural look",
+        "text": "Toenail restoration"
+      }
+    ]
+  },
+  "first_visit": {
+    "photo": "/images/treatment-room.jpg",
+    "photo_alt": "A bright, clean treatment room with a padded pedicure chair",
+    "eyebrow": "Your first visit",
+    "heading": "Three simple steps to happier feet.",
+    "steps": [
+      {
+        "title": "Send your new client details",
+        "text": "Please submit your new client assessment before booking."
+      },
+      {
+        "title": "Book your appointment",
+        "text": "Book online or call us. For waterless clinical pedicures, a consultation is recommended to determine your level of service."
+      },
+      {
+        "title": "Relax in our Davie office",
+        "text": "Expert, personalized care in a caring, modern environment."
+      }
+    ]
+  },
+  "team": {
+    "photo": "/images/founders.jpg",
+    "photo_alt": "Co-founders Alexandra and Jay standing together",
+    "eyebrow": "Our team",
+    "heading": "Your feet are in caring hands.",
+    "intro": "Our trained and certified team proudly delivers health-focused waterless pedicures, backed by referral partnerships with trusted area podiatrists. Our mission is simple: to make foot health safe, comfortable, and accessible, so every client leaves healthier and cared for.",
+    "stats": [
+      {
+        "title": "20+ years",
+        "text": "Experience"
+      },
+      {
+        "title": "3,000+ clients",
+        "text": "Trusted since 2024"
+      },
+      {
+        "title": "Sterile protocols",
+        "text": "Single-use instruments"
+      }
+    ],
+    "people": [
+      {
+        "name": "Jay Mella-Mignon",
+        "role": "Co-Founder, Lead Certified Advanced Medical Nail Technician and Instructor",
+        "bio": "Trained in Oncology Pedicure Care. Brings artistry and expertise to your service.",
+        "photo": "/images/team-jay.jpg"
+      },
+      {
+        "name": "Alexandra",
+        "role": "Co-Founder",
+        "bio": "Dedicated to growth and client care.",
+        "photo": "/images/team-alexandra.jpg"
+      },
+      {
+        "name": "Jazzy",
+        "role": "Licensed Nail Technician",
+        "bio": "Ensures your nails look perfect.",
+        "photo": "/images/team-jazzy.jpg"
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Client stories",
+    "heading": "From the people we've cared for.",
+    "items": [
+      {
+        "name": "Michele Singer",
+        "source": "Google review",
+        "text": "\"OMG… words can't describe the customer service and treatment I just got! Issues with both feet from wearing the wrong sneakers for too long. Called Wellness Pedicures and was so impressed as soon as I walked through the door. The owner Judith, and my tech, Sara, made me feel so comfortable and relaxed. I can now walk without pain. I WILL be back and can't wait until my next visit. I highly recommend this place!\""
+      },
+      {
+        "name": "Katherine",
+        "source": "Google review",
+        "text": "\"Recently, I took my diabetic grandmother in for a wellness pedicure, and I honestly can't say enough amazing things about the experience. From the moment we walked in, everyone was so welcoming, kind, and attentive.\n\nMy grandmother was beyond grateful for the care and attention she received. She was so happy with how wonderful her feet looked and, most importantly, how comfortable and cared for she felt throughout the entire experience.\n\nShe's already excited for her next appointment. Thank you for making such a positive difference and giving her an experience she truly enjoyed. Highly recommend!\""
+      }
+    ]
+  },
+  "partner": {
+    "eyebrow": "Partner with us",
+    "heading": "Bringing safe, expert-guided foot care to more people.",
+    "intro": "We partner with podiatrists for referrals — and with care communities, employers, and vendors — to reach the people who need foot care most.",
+    "serve": [
+      "Individuals and families",
+      "Diabetic and senior clients",
+      "Podiatry practices and healthcare offices",
+      "Senior living and care communities",
+      "Employers and wellness programs"
+    ],
+    "why": [
+      "Trusted referral partner for podiatrists",
+      "On-site and mobile foot care services",
+      "Co-branded events and health education",
+      "Open to product and supply vendors",
+      "Bilingual English/Spanish service"
+    ]
+  },
+  "visit": {
+    "heading": "Treat your feet. They've earned it."
+  }
+}

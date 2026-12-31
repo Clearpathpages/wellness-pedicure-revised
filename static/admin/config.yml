@@ -1,0 +1,278 @@
+# The owner's editor at /admin. Fields here must match content/*.json and build.mjs.
+backend:
+  name: git-gateway
+  branch: main
+  squash_merges: true
+
+# Save = draft (a pull request, nothing goes live). Publish = goes live (one Netlify deploy).
+publish_mode: editorial_workflow
+
+site_url: https://wellness-pedicures.com
+display_url: https://wellness-pedicures.com
+logo:
+  src: /logo.png
+
+media_folder: static/images
+public_folder: /images
+
+editor:
+  preview: false
+
+x-photo: &photo
+  widget: image
+  choose_url: false
+  pattern: ['\.([jJ][pP][eE]?[gG]|[pP][nN][gG]|[wW][eE][bB][pP])$', 'Please use a JPG, PNG or WebP photo']
+  media_library: { config: { max_file_size: 10485760 } }
+
+x-title-text: &title_text
+  - { name: title, label: Title, widget: string }
+  - { name: text, label: Text, widget: text }
+
+collections:
+  - name: website
+    label: Your website
+    label_singular: page
+    description: "Pick a page to edit. Click Save to keep a draft; nothing changes on the website yet. When you are finished, change Status to Ready, then click Publish. Your changes go live in a few minutes. Make all your changes to a page first, then publish once."
+    files:
+      - name: services
+        label: "Services & prices"
+        file: content/services.json
+        fields:
+          - { name: heading, label: Page heading, widget: string }
+          - { name: heading_accent, label: "Page heading, green part", widget: string, required: false }
+          - { name: intro, label: Introduction, widget: text, hint: "Links look like \\[words\\]\\(address\\). Keep the brackets when you change the words." }
+          - name: groups
+            label: Service groups
+            label_singular: group
+            widget: list
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Group name, widget: string }
+              - name: services
+                label: Services
+                label_singular: service
+                widget: list
+                collapsed: true
+                summary: "{{fields.name}} ({{fields.price}})"
+                fields:
+                  - { name: name, label: Service name, widget: string }
+                  - { name: price, label: Price, widget: string, hint: "For example $95.00 or Ask for pricing. Square has its own price list, so change the price there too." }
+                  - { name: time, label: How long it takes, widget: string, hint: "For example 45 mins" }
+                  - { name: summary, label: Short description, widget: text }
+                  - { name: details, label: More details, widget: text, required: false, hint: "Shown when a client picks this service. Leave an empty line to start a new paragraph." }
+                  - { name: notes, label: Important note, widget: text, required: false, hint: "Shown in a highlighted box, for example a deposit rule." }
+                  - { name: square_id, label: Square booking link, widget: string, required: false, hint: "For a new service, paste its Square booking link here. If this is empty, the button opens your full Square menu." }
+                  - { name: id, label: Id, widget: hidden, required: false }
+
+      - name: hours
+        label: "Special offer & opening hours"
+        file: content/hours.json
+        fields:
+          - { name: promo, label: Special offer bar, widget: string, required: false, hint: "The purple bar at the top of every page. Leave it empty to hide the bar." }
+          - name: hours
+            label: Opening hours
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{fields.day}}: {{fields.hours}}"
+            fields:
+              - { name: day, label: Day, widget: hidden }
+              - { name: hours, label: Hours, widget: string, hint: "For example 10:00 am to 5:00 pm, or Closed" }
+
+      - name: home
+        label: Home page
+        file: content/home.json
+        fields:
+          - name: hero
+            label: Top of the page
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: Small line above the heading, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: heading_accent, label: "Heading, green part", widget: string, required: false }
+              - { name: intro, label: Introduction, widget: text }
+              - { name: photo, label: Photo, <<: *photo }
+              - { name: photo_alt, label: Describe the photo, widget: string, hint: "Read aloud to visitors who can't see the photo." }
+          - name: credentials
+            label: Credentials strip
+            widget: list
+            allow_add: false
+            allow_remove: false
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields: *title_text
+          - name: concerns
+            label: What's bothering your feet?
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: Small line above the heading, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: intro, label: Introduction, widget: text }
+              - name: items
+                label: Foot concerns
+                widget: list
+                allow_add: false
+                allow_remove: false
+                collapsed: true
+                summary: "{{fields.tab}}"
+                fields:
+                  - { name: tab, label: Concern, widget: string }
+                  - { name: title, label: Treatment name, widget: string }
+                  - { name: description, label: Description, widget: text }
+                  - { name: note, label: Note, widget: text, required: false }
+                  - { name: service, label: Service, widget: hidden, required: false }
+              - { name: care_heading, label: Care list heading, widget: string }
+              - { name: care_for, label: Care list, label_singular: item, widget: list, field: { name: item, label: Item, widget: string } }
+              - { name: care_note, label: Text under the care list, widget: text }
+          - name: oncology
+            label: Oncology care
+            widget: object
+            collapsed: true
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - { name: title, label: Service name, widget: string }
+              - { name: description, label: Description, widget: text }
+              - { name: who, label: Who it's for, widget: text }
+              - { name: included, label: What's included, label_singular: item, widget: list, min: 1, collapsed: true, summary: "{{fields.title}}", fields: *title_text }
+              - name: faq
+                label: Questions and answers
+                label_singular: question
+                widget: list
+                min: 1
+                collapsed: true
+                summary: "{{fields.question}}"
+                fields:
+                  - { name: question, label: Question, widget: string }
+                  - { name: answer, label: Answer, widget: text }
+              - { name: disclaimer, label: Health disclaimer, widget: text, hint: "Please keep the point that this is not medical treatment." }
+          - name: waterless
+            label: Why waterless
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: Small line above the heading, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: intro, label: Introduction, widget: text }
+              - { name: points, label: Reasons, widget: list, allow_add: false, allow_remove: false, collapsed: true, summary: "{{fields.title}}", fields: *title_text }
+          - name: gallery
+            label: Photo gallery
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: Small line above the heading, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: intro, label: Introduction, widget: text }
+              - name: photos
+                label: Photos
+                label_singular: photo
+                widget: list
+                min: 1
+                max: 12
+                collapsed: true
+                summary: "{{fields.caption}}"
+                hint: "Only use client photos you have permission to share. Rows of 4 look best."
+                fields:
+                  - { name: photo, label: Photo, <<: *photo }
+                  - { name: caption, label: Caption, widget: string }
+                  - { name: alt, label: Describe the photo, widget: string, hint: "Read aloud to visitors who can't see the photo." }
+              - name: before_after
+                label: Before and after
+                label_singular: pair
+                widget: list
+                max: 4
+                collapsed: true
+                summary: "{{fields.text}}"
+                hint: "Only use client photos you have permission to share."
+                fields:
+                  - { name: before, label: Before photo, <<: *photo }
+                  - { name: before_alt, label: Describe the before photo, widget: string }
+                  - { name: after, label: After photo, <<: *photo }
+                  - { name: after_alt, label: Describe the after photo, widget: string }
+                  - { name: text, label: Text under the photos, widget: string }
+          - name: first_visit
+            label: Your first visit
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: Small line above the heading, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: photo, label: Photo, <<: *photo }
+              - { name: photo_alt, label: Describe the photo, widget: string }
+              - { name: steps, label: Steps, widget: list, allow_add: false, allow_remove: false, allow_reorder: false, collapsed: true, summary: "{{fields.title}}", fields: *title_text }
+          - name: team
+            label: Our team
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: Small line above the heading, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: intro, label: Introduction, widget: text }
+              - { name: photo, label: Main team photo, <<: *photo }
+              - { name: photo_alt, label: Describe the photo, widget: string }
+              - { name: stats, label: Highlights, widget: list, allow_add: false, allow_remove: false, collapsed: true, summary: "{{fields.title}}", fields: *title_text }
+              - name: people
+                label: Team members
+                label_singular: team member
+                widget: list
+                min: 1
+                collapsed: true
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: Name, widget: string }
+                  - { name: role, label: Role, widget: string }
+                  - { name: bio, label: About them, widget: text }
+                  - { name: photo, label: Photo, <<: *photo }
+          - name: reviews
+            label: Client reviews
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: Small line above the heading, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - name: items
+                label: Reviews
+                label_singular: review
+                widget: list
+                min: 1
+                collapsed: true
+                summary: "{{fields.name}}"
+                hint: "Real 5-star reviews only, in the client's own words."
+                fields:
+                  - { name: name, label: Client name, widget: string }
+                  - { name: source, label: Where it was posted, widget: string, default: Google review }
+                  - { name: text, label: Review, widget: text }
+          - name: partner
+            label: Partner with us
+            widget: object
+            collapsed: true
+            fields:
+              - { name: eyebrow, label: Small line above the heading, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: intro, label: Introduction, widget: text }
+              - { name: serve, label: Who we serve, label_singular: item, widget: list, field: { name: item, label: Item, widget: string } }
+              - { name: why, label: Why partner with us, label_singular: item, widget: list, field: { name: item, label: Item, widget: string } }
+          - name: visit
+            label: Visit us
+            widget: object
+            collapsed: true
+            fields:
+              - { name: heading, label: Heading, widget: string }
+
+      - name: careers
+        label: Careers page
+        file: content/careers.json
+        fields:
+          - { name: heading, label: Heading, widget: string }
+          - { name: heading_accent, label: "Heading, green part", widget: string, required: false }
+          - { name: intro, label: Introduction, widget: text }
+          - { name: job_title, label: Job title, widget: string }
+          - { name: job_text, label: Job description, widget: text }
+          - { name: apply_link, label: Application form link, widget: string, pattern: ['^https://\S+$', 'Must be a full link starting with https://'] }
+          - { name: apply_note, label: Small note, widget: text }
+          - { name: list_heading, label: List heading, widget: string }
+          - { name: list, label: List, label_singular: item, widget: list, field: { name: item, label: Item, widget: string } }

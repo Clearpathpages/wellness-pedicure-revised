@@ -1,0 +1,33 @@
+{
+  "promo": "Enjoy 10% off this month. Refer a friend and save!",
+  "hours": [
+    {
+      "day": "Monday",
+      "hours": "10:00 am to 5:00 pm"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "10:00 am to 7:00 pm"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "10:00 am to 5:00 pm"
+    },
+    {
+      "day": "Thursday",
+      "hours": "10:00 am to 7:00 pm"
+    },
+    {
+      "day": "Friday",
+      "hours": "10:00 am to 5:00 pm"
+    },
+    {
+      "day": "Saturday",
+      "hours": "Closed"
+    },
+    {
+      "day": "Sunday",
+      "hours": "Closed"
+    }
+  ]
+}
